@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | YMDO-SL</title>
+  <meta name="description" content="Get in touch with YMDO-SL. Find our office address, phone, email, and social media links.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+</head>
+<body>
+  <div id="loading-screen">
+    <img src="assets/images/logo-white.svg" alt="YMDO-SL" class="loading-logo">
+    <div class="loading-bar"><div class="loading-bar-fill"></div></div>
+    <p class="loading-text">Loading</p>
+  </div>
+  <div id="scroll-progress"></div>
+  <div id="navbar-placeholder"></div>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="hero-eyebrow" data-aos="fade-down">Get in Touch</span>
+      <h1 data-aos="fade-up" data-delay="100">Contact Us</h1>
+      <p data-aos="fade-up" data-delay="200">We would love to hear from you. Reach out to learn more about our work or explore partnership opportunities.</p>
+      <ul class="breadcrumb" data-aos="fade-up" data-delay="300">
+        <li><a href="index.html">Home</a></li>
+        <li><i class="fas fa-chevron-right"></i></li>
+        <li>Contact</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div data-aos="fade-right">
+          <h2 class="mb-4">Contact Information</h2>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-info-text">
+              <h4>Office Address</h4>
+              <p>YMDO-SL Headquarters<br>Freetown, Sierra Leone</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-info-text">
+              <h4>Phone</h4>
+              <p>+232 00 000000</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-info-text">
+              <h4>Email</h4>
+              <p>info@ymdosl.org</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fas fa-clock"></i></div>
+            <div class="contact-info-text">
+              <h4>Office Hours</h4>
+              <p>Monday &ndash; Friday: 9:00 AM &ndash; 5:00 PM<br>Saturday &ndash; Sunday: Closed</p>
+            </div>
+          </div>
+
+          <div class="mt-3">
+            <h4 class="mb-2">Follow Us</h4>
+            <div class="footer-social" style="gap:0.75rem">
+              <a href="#" aria-label="Facebook" style="background:var(--navy-50)"><i class="fab fa-facebook-f" style="color:var(--navy-700)"></i></a>
+              <a href="#" aria-label="Twitter" style="background:var(--navy-50)"><i class="fab fa-twitter" style="color:var(--navy-700)"></i></a>
+              <a href="#" aria-label="Instagram" style="background:var(--navy-50)"><i class="fab fa-instagram" style="color:var(--navy-700)"></i></a>
+              <a href="#" aria-label="LinkedIn" style="background:var(--navy-50)"><i class="fab fa-linkedin-in" style="color:var(--navy-700)"></i></a>
+              <a href="#" aria-label="YouTube" style="background:var(--navy-50)"><i class="fab fa-youtube" style="color:var(--navy-700)"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div data-aos="fade-left">
+          <h2 class="mb-4">Send Us a Message</h2>
+          <div id="form-success" style="display:none;padding:1rem 1.5rem;background:var(--green-50);color:var(--green-700);border-radius:12px;margin-bottom:1.5rem;border:1px solid var(--green-200)">
+            <i class="fas fa-check-circle"></i> Thank you! Your message has been sent. We will get back to you soon.
+          </div>
+          <form id="contact-form">
+            <div class="grid grid-2 gap-2">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" class="form-control" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-control" placeholder="What is this about?" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" class="form-control" placeholder="Your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg"><i class="fas fa-paper-plane"></i> Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-heading" data-aos="fade-up">
+        <span class="eyebrow">Find Us</span>
+        <h2>Our Location</h2>
+        <p>Visit our office in Freetown, Sierra Leone.</p>
+      </div>
+      <div class="map-placeholder rounded-lg" data-aos="fade-up" data-delay="100">
+        <div style="text-align:center">
+          <i class="fas fa-map-marked-alt" style="font-size:4rem;margin-bottom:1rem"></i>
+          <h4>Interactive Map</h4>
+          <p>Google Maps integration will appear here</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+  <button id="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

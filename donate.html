@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate / Partner | YMDO-SL</title>
+  <meta name="description" content="Support YMDO-SL's mission to empower youth in Sierra Leone. Donate or partner with us to create lasting change.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+</head>
+<body>
+  <div id="loading-screen">
+    <img src="assets/images/logo-white.svg" alt="YMDO-SL" class="loading-logo">
+    <div class="loading-bar"><div class="loading-bar-fill"></div></div>
+    <p class="loading-text">Loading</p>
+  </div>
+  <div id="scroll-progress"></div>
+  <div id="navbar-placeholder"></div>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="hero-eyebrow" data-aos="fade-down">Make a Difference</span>
+      <h1 data-aos="fade-up" data-delay="100">Donate &amp; Partner</h1>
+      <p data-aos="fade-up" data-delay="200">Your support empowers young people across Sierra Leone to build brighter futures for themselves and their communities.</p>
+      <ul class="breadcrumb" data-aos="fade-up" data-delay="300">
+        <li><a href="index.html">Home</a></li>
+        <li><i class="fas fa-chevron-right"></i></li>
+        <li>Donate</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-heading" data-aos="fade-up">
+        <span class="eyebrow">Your Impact</span>
+        <h2>Choose Your Contribution</h2>
+        <p>Every donation, big or small, makes a real difference in the lives of young people.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="donate-card" data-aos="fade-up" data-delay="100" style="border:2px solid var(--border)">
+          <h4 class="mb-1">Friend</h4>
+          <div class="donate-amount">$25</div>
+          <p class="text-muted" style="font-size:0.875rem">per month</p>
+          <ul class="donate-features">
+            <li><i class="fas fa-check"></i> Supports 5 youth with educational materials</li>
+            <li><i class="fas fa-check"></i> Quarterly impact reports</li>
+            <li><i class="fas fa-check"></i> Recognition on our website</li>
+          </ul>
+          <a href="#donate-form" class="btn btn-outline" style="width:100%;justify-content:center">Donate</a>
+        </div>
+        <div class="donate-card" data-aos="fade-up" data-delay="200" style="border:2px solid var(--accent);transform:scale(1.05)">
+          <div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--accent);color:var(--navy-900);padding:4px 16px;border-radius:20px;font-size:0.75rem;font-weight:700;font-family:var(--font-heading)">POPULAR</div>
+          <h4 class="mb-1">Champion</h4>
+          <div class="donate-amount">$50</div>
+          <p class="text-muted" style="font-size:0.875rem">per month</p>
+          <ul class="donate-features">
+            <li><i class="fas fa-check"></i> Supports 10 youth with skills training</li>
+            <li><i class="fas fa-check"></i> Monthly impact reports</li>
+            <li><i class="fas fa-check"></i> Invitations to special events</li>
+            <li><i class="fas fa-check"></i> Personalized thank-you message</li>
+          </ul>
+          <a href="#donate-form" class="btn btn-accent" style="width:100%;justify-content:center">Donate</a>
+        </div>
+        <div class="donate-card" data-aos="fade-up" data-delay="300" style="border:2px solid var(--border)">
+          <h4 class="mb-1">Leader</h4>
+          <div class="donate-amount">$100</div>
+          <p class="text-muted" style="font-size:0.875rem">per month</p>
+          <ul class="donate-features">
+            <li><i class="fas fa-check"></i> Supports 20 youth with full program access</li>
+            <li><i class="fas fa-check"></i> Monthly impact reports</li>
+            <li><i class="fas fa-check"></i> Invitations to all events</li>
+            <li><i class="fas fa-check"></i> Annual impact briefing with leadership</li>
+            <li><i class="fas fa-check"></i> Featured on our partners page</li>
+          </ul>
+          <a href="#donate-form" class="btn btn-outline" style="width:100%;justify-content:center">Donate</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container container-narrow">
+      <div class="section-heading" data-aos="fade-up">
+        <span class="eyebrow">One-Time Gift</span>
+        <h2>Make a Donation</h2>
+        <p>Choose an amount and help us reach more young people across Sierra Leone.</p>
+      </div>
+      <div id="donate-success" style="display:none;padding:1rem 1.5rem;background:var(--green-50);color:var(--green-700);border-radius:12px;margin-bottom:1.5rem;border:1px solid var(--green-200);text-align:center">
+        <i class="fas fa-check-circle"></i> Thank you for your generosity! Your donation will make a real difference.
+      </div>
+      <form id="donate-form" data-aos="fade-up" data-delay="100" style="background:var(--bg);padding:2.5rem;border-radius:24px;box-shadow:var(--shadow-md);border:1px solid var(--border)">
+        <div class="form-group">
+          <label>Choose Amount</label>
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:0.75rem;margin-top:0.5rem">
+            <button type="button" class="btn btn-outline" style="justify-content:center">$10</button>
+            <button type="button" class="btn btn-outline" style="justify-content:center">$25</button>
+            <button type="button" class="btn btn-outline" style="justify-content:center">$50</button>
+            <button type="button" class="btn btn-outline" style="justify-content:center">$100</button>
+          </div>
+        </div>
+        <div class="grid grid-2 gap-2">
+          <div class="form-group">
+            <label for="donor-name">Full Name</label>
+            <input type="text" id="donor-name" class="form-control" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="donor-email">Email Address</label>
+            <input type="email" id="donor-email" class="form-control" placeholder="you@example.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="donor-amount">Custom Amount (USD)</label>
+          <input type="number" id="donor-amount" class="form-control" placeholder="Enter amount" min="1" required>
+        </div>
+        <button type="submit" class="btn btn-accent btn-lg" style="width:100%;justify-content:center"><i class="fas fa-heart"></i> Donate Now</button>
+        <p style="text-align:center;margin-top:1rem;font-size:0.875rem;color:var(--text-muted)"><i class="fas fa-lock"></i> Your donation is secure and tax-deductible.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-heading" data-aos="fade-up">
+        <span class="eyebrow">Other Ways to Help</span>
+        <h2>Partner With Us</h2>
+        <p>Beyond donations, there are many ways to support our mission.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="pillar-card" data-aos="fade-up" data-delay="100">
+          <div class="pillar-icon"><i class="fas fa-handshake"></i></div>
+          <h4>Corporate Partnership</h4>
+          <p class="text-muted">Partner with us to support youth programs through funding, expertise, or employee volunteering.</p>
+          <a href="contact.html" class="btn btn-sm btn-outline mt-2">Learn More</a>
+        </div>
+        <div class="pillar-card" data-aos="fade-up" data-delay="200">
+          <div class="pillar-icon"><i class="fas fa-users"></i></div>
+          <h4>Volunteer</h4>
+          <p class="text-muted">Share your time and skills to support our programs and make a direct impact.</p>
+          <a href="contact.html" class="btn btn-sm btn-outline mt-2">Get Involved</a>
+        </div>
+        <div class="pillar-card" data-aos="fade-up" data-delay="300">
+          <div class="pillar-icon"><i class="fas fa-share-alt"></i></div>
+          <h4>Spread the Word</h4>
+          <p class="text-muted">Follow us on social media and share our work with your network to amplify our impact.</p>
+          <a href="contact.html" class="btn btn-sm btn-outline mt-2">Connect</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+  <button id="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
